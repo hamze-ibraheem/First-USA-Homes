@@ -1,0 +1,6 @@
+{
+  "name": "First USA Homes",
+  "description": "Landing page for First USA Homes Realty",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
