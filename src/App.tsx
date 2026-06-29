@@ -20,6 +20,14 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <a
+        href="https://auroraadv.co/?tab=wizard"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-8 right-8 w-32 h-32 bg-[#D4AF37] text-[#0A1D37] rounded-full flex items-center justify-center p-4 text-center font-black text-sm shadow-2xl hover:scale-105 transition-transform border-4 border-white z-50 uppercase tracking-tighter leading-tight hover:brightness-110"
+      >
+        Get this<br/>website<br/>for only<br/>$999
+      </a>
     </div>
   );
 }
